@@ -103,3 +103,15 @@ Every simulation response must contain, in order:
 
 Code changes must additionally report the exact test command run and its
 outcome.
+
+<!-- review-case -->
+## Synthetic review pair
+
+The [record reviewer](agents/showcase_agent.py) identifies missing fields. The [handoff checker](agents/handoff.py) rejects changed IDs, findings or review status. Follow the [case skill](skills/review-simulation-assumptions/SKILL.md) from the project root. Neither agent needs credentials or a network connection.
+
+<!-- report-review -->
+## Report review
+
+[Whose median is reported?](SHOWCASE.md) · [Skill](skills/check-report/SKILL.md) · [Offline reviewer](agents/report.py)
+
+It is not the median time for the full cohort or a patient prognosis.

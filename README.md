@@ -1,4 +1,22 @@
-# metabolic-diabetic-biotwin
+# Systems pharmacology | Whose median is reported?
+
+Compare the subgroup behind the reported median with the full virtual cohort.
+
+[![Virtual subjects: 120 · Threshold crossings: 9](media/review.gif)](media/showcase.mp4)
+
+**9 ÷ 120 × 100 = 7.5%** · Virtual subjects: 120 · Threshold crossings: 9
+
+The 8.2-year median describes only the subgroup crossing the model threshold within ten years. It is not the median time for the full cohort or a patient prognosis.
+
+[See the calculation](SHOWCASE.md) · [Source figures](examples/report-input.json) · [Result](examples/report-result.json) · [HD video](media/showcase.mp4) · [Still image](media/showcase-poster.png)
+
+Run `python -m agents.report` locally or [check an answer from Claude or ChatGPT](SHOWCASE.md#check-a-claude-or-chatgpt-answer).
+[Agents](AGENTS.md) · [Skill library](SKILLS.md) · [Report skill](skills/check-report/SKILL.md)
+
+Synthetic project example or software check. The 3D artwork is illustrative. Research and education only.
+
+## Original toolkit: metabolic-diabetic-biotwin
+<!-- review-end -->
 
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
@@ -286,3 +304,9 @@ Email: nareshbhargava98@gmail.com
 ## License
 
 MIT — see [LICENSE](LICENSE). Copyright (c) 2026 Naresh Vallakati.
+
+
+<!-- agent-showcase -->
+## Synthetic agent showcase
+
+See [SHOWCASE.md](SHOWCASE.md) for the source-linked report, animated walkthrough, and [SKILLS.md](SKILLS.md) index. The example is synthetic and not validated for clinical or regulatory use.

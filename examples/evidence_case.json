@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "project": "metabolic-diabetic-biotwin",
+  "question": "Review the assumptions documented for an illustrative simulation.",
+  "required_fields": [
+    "source",
+    "review_note",
+    "simulation_assumptions"
+  ],
+  "records": [
+    {
+      "id": "SYN-01",
+      "metadata": {
+        "source": "Fabricated training record",
+        "review_note": "Illustrative example",
+        "simulation_assumptions": "Documented in the example"
+      }
+    },
+    {
+      "id": "SYN-02",
+      "metadata": {
+        "source": "Fabricated training record",
+        "review_note": "Illustrative example",
+        "simulation_assumptions": null
+      }
+    }
+  ]
+}

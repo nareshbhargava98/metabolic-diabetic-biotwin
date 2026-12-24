@@ -1,0 +1,10 @@
+{
+  "project": "metabolic-diabetic-biotwin",
+  "sources": [
+    "README.md \u00b7 Demo output"
+  ],
+  "status": "Human review required",
+  "count": 9,
+  "denominator": 120,
+  "percent": 7.5
+}

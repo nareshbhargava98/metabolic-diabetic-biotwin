@@ -1,0 +1,16 @@
+{
+  "project": "metabolic-diabetic-biotwin",
+  "domain": "Systems pharmacology",
+  "title": "Whose median is reported?",
+  "baseline": "Virtual subjects",
+  "observed": "Threshold crossings",
+  "total": 120,
+  "value": 9,
+  "method": "Compare the subgroup behind the reported median with the full virtual cohort.",
+  "interpretation": "The 8.2-year median describes only the subgroup crossing the model threshold within ten years.",
+  "limitation": "It is not the median time for the full cohort or a patient prognosis.",
+  "sources": [
+    "README.md \u00b7 Demo output"
+  ],
+  "dataset": "Synthetic project data or software checks"
+}

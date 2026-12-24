@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "project": "metabolic-diabetic-biotwin",
+  "agent": "Digital twin record review agent",
+  "question": "Review the assumptions documented for an illustrative simulation.",
+  "dataset": "Bundled synthetic example",
+  "records_reviewed": 2,
+  "records_with_missing_metadata": 1,
+  "findings": [
+    {
+      "record_id": "SYN-02",
+      "missing_fields": [
+        "simulation_assumptions"
+      ]
+    }
+  ],
+  "status": "Human review required",
+  "disclaimer": "Metadata completeness only; not scientific, clinical, or regulatory evidence."
+}

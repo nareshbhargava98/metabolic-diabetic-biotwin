@@ -1,0 +1,12 @@
+{
+  "project": "metabolic-diabetic-biotwin",
+  "findings": [
+    {
+      "record_id": "SYN-02",
+      "missing_fields": [
+        "simulation_assumptions"
+      ]
+    }
+  ],
+  "status": "Human review required"
+}
